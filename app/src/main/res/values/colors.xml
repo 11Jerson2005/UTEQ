@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta "Nocturna": azul noche + ámbar + celeste -->
+    <!-- (se conservan los nombres para no tocar el código) -->
+    <color name="uteq_green">#F5A524</color>        <!-- acento ámbar -->
+    <color name="uteq_green_dark">#FCD34D</color>   <!-- ámbar claro (texto sobre chips) -->
+    <color name="uteq_green_light">#33280F</color>  <!-- fondo de chips / íconos -->
+    <color name="uteq_yellow">#F5A524</color>
+    <color name="uteq_gold">#38BDF8</color>         <!-- etiquetas en celeste -->
+    <color name="uteq_gold_light">#0C2A3A</color>
+
+    <!-- Barra superior y fondo -->
+    <color name="barra">#0B1120</color>
+    <color name="barra_borde">#1E293B</color>
+
+    <!-- Superficies -->
+    <color name="fondo">#0F172A</color>
+    <color name="superficie">#182235</color>
+    <color name="superficie_alta">#212D44</color>
+    <color name="borde">#2A3650</color>
+    <color name="placeholder">#26324A</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparente">#00000000</color>
+    <color name="velo_oscuro">#B3000000</color>
+    <color name="sobre_acento">#1A1203</color>
+
+    <!-- Texto -->
+    <color name="texto_principal">#E8EDF7</color>
+    <color name="texto_secundario">#A3B0C7</color>
+    <color name="texto_tenue">#6B7A94</color>
+
+    <!-- Nombres del diseño anterior -->
+    <color name="brand_primary">#F5A524</color>
+    <color name="brand_primary_dark">#0B1120</color>
+    <color name="brand_accent">#F5A524</color>
+    <color name="brand_surface">#0F172A</color>
+    <color name="brand_card">#182235</color>
+    <color name="brand_pill_active">#33280F</color>
+    <color name="text_primary">#E8EDF7</color>
+    <color name="text_secondary">#A3B0C7</color>
+</resources>

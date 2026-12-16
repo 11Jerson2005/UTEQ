@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ítem del menú lateral: seleccionado = fondo tenue + barra ámbar a la izquierda -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true">
+        <layer-list>
+            <item><shape><solid android:color="@color/superficie_alta" /></shape></item>
+            <item android:gravity="start|fill_vertical" android:width="4dp">
+                <shape><solid android:color="@color/uteq_green" /></shape>
+            </item>
+        </layer-list>
+    </item>
+    <item><shape><solid android:color="@android:color/transparent" /></shape></item>
+</selector>
