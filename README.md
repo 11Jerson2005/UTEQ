@@ -1,3 +1,8 @@
+<img width="1365" height="767" alt="WhatsApp Image 2026-12-16 at 7 35 25 AM" src="https://github.com/user-attachments/assets/58f3333e-2943-452f-aa01-97c3a4d0570e" />
+<img width="1365" height="767" alt="WhatsApp Image 2026-12-16 at 7 35 38 AM" src="https://github.com/user-attachments/assets/eec56fd1-4d68-4711-89cd-c7e10d63564d" />
+<img width="1365" height="767" alt="WhatsApp Image 2026-12-16 at 7 39 20 AM" src="https://github.com/user-attachments/assets/9bbf28ff-4dc9-4a1c-826f-ad2cc83fbc1c" />
+<img width="1365" height="767" alt="WhatsApp Image 2026-12-16 at 7 39 33 AM" src="https://github.com/user-attachments/assets/b9184a9b-4cf0-40d7-b7ee-f2d18a392e24" />
+<img width="1365" height="767" alt="WhatsApp Image 2026-12-16 at 7 35 14 AM" src="https://github.com/user-attachments/assets/41e7b70a-eefc-44fe-aebb-a26a0ed4c41c" />
 # UTEQ App
 
 App Android (Kotlin) de la Universidad Técnica Estatal de Quevedo (UTEQ) con **3 perfiles**: Estudiante, Profesor y Visitante externo. Cada perfil tiene su propio menú lateral y su propia pantalla de inicio.
